@@ -51,7 +51,7 @@ staticscript/
 ├── LICENSE
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md
-├── docs/                 Language specification, version 0.0 (6 files)
+├── docs/                 Language specification, version 0.0 (5 files)
 ├── examples/             Example programs (10)
 ├── tests/                Conformance tests + runner (18 tests)
 ├── compiler/             Placeholder: compiler not built yet
@@ -71,7 +71,6 @@ across all files. See [`docs/README.md`](docs/README.md) for an index.
 | [`03-declarations.md`](docs/03-declarations.md) | §3, §4 | Functions, statements, classes, structs, interfaces, generics, iteration |
 | [`04-safety-and-errors.md`](docs/04-safety-and-errors.md) | §5, §6, §7 | Ownership and borrowing, `unsafe`, panics and exceptions |
 | [`05-systems-programming.md`](docs/05-systems-programming.md) | §8–§13 | FFI, inline assembly, concurrency, attributes, intrinsics, modules |
-| [`06-examples.md`](docs/06-examples.md) | §14 | Complete examples and ill-formed programs |
 
 ## Examples
 
@@ -117,4 +116,3 @@ Specification fixes, new examples and new tests are welcome. See
 ## License
 
 [MIT](LICENSE)
-
