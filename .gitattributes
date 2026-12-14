@@ -1,0 +1,7 @@
+* text=auto eol=lf
+
+# StaticScript has no GitHub language yet; highlight .ss as TypeScript.
+*.ss linguist-language=TypeScript
+
+# Count the specification as documentation, not code.
+docs/** linguist-documentation
