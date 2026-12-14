@@ -12,7 +12,7 @@ The compiler is under maintenance and not built yet (see
 
 ## Specification changes
 
-- Section numbers (§) are global across the six files in `docs/`. Keep them
+- Section numbers (§) are global across the five files in `docs/`. Keep them
   stable, and update cross-references when a section moves.
 - Use *shall* / *shall not* for requirements and *may* / *can* for permissions
   (spec §1.4). Code blocks use `ts`, and an ill-formed construct is marked with
