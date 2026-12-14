@@ -2,7 +2,7 @@
 
 **Version 0.0**
 
-This specification is divided into six files. This file contains §1 and the table of contents.
+This specification is divided into five files. This file contains §1 and the table of contents.
 
 ---
 
@@ -62,7 +62,6 @@ The declaration `import { Vector } from "./vector"` resolves to the file `./vect
 | [`03-declarations.md`](03-declarations.md) | §3, §4 | Functions, statements, classes, structs, interfaces, generics, iteration |
 | [`04-safety-and-errors.md`](04-safety-and-errors.md) | §5, §6, §7 | Ownership and borrowing, `unsafe`, panics and exceptions |
 | [`05-systems-programming.md`](05-systems-programming.md) | §8–§13 | FFI, inline assembly, concurrency, attributes, intrinsics, modules and libraries |
-| [`06-examples.md`](06-examples.md) | §14 | Complete examples and examples of ill-formed programs |
 
 ### 1.6 A first program
 
